@@ -63,7 +63,7 @@ export const siteConfig: SiteConfig = {
   email: "imadalics01@gmail.com",
   customerWhatsApp: "923275656838",
   customerWhatsAppDisplay: "+92 327 5656838",
-  logoPath: "/images/logo/imaro-logo.svg",
+  logoPath: "/images/logo/logo.png",
   social: {
     instagram: "https://www.instagram.com/imarowatches?dmpr=dDV5NXBibTRydzM1",
     facebook: null, // Configurable placeholder until official Facebook URL is provided

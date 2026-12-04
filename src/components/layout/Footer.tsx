@@ -12,13 +12,8 @@ import {
 } from "@/lib/whatsapp";
 
 function checkLogoExists(): boolean {
-  const logoFile = path.join(
-    process.cwd(),
-    "public",
-    "images",
-    "logo",
-    "imaro-logo.svg"
-  );
+  const relativeLogo = siteConfig.logoPath.replace(/^\/+/, "");
+  const logoFile = path.join(process.cwd(), "public", relativeLogo);
   return fs.existsSync(logoFile);
 }
 

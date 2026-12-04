@@ -6,16 +6,12 @@ import { BrandLogo } from "@/components/layout/BrandLogo";
 import { DesktopNavigation } from "@/components/layout/DesktopNavigation";
 import { MobileNavigation } from "@/components/layout/MobileNavigation";
 import { Container } from "@/components/ui/Container";
+import { siteConfig } from "@/config/site";
 import { getGeneralEnquiryWhatsAppUrl } from "@/lib/whatsapp";
 
 function checkLogoExists(): boolean {
-  const logoFile = path.join(
-    process.cwd(),
-    "public",
-    "images",
-    "logo",
-    "imaro-logo.svg"
-  );
+  const relativeLogo = siteConfig.logoPath.replace(/^\/+/, "");
+  const logoFile = path.join(process.cwd(), "public", relativeLogo);
   return fs.existsSync(logoFile);
 }
 
