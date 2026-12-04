@@ -55,7 +55,7 @@ export const siteConfig: SiteConfig = {
     "Curated luxury timepieces for discerning collectors across Pakistan, paired with personal WhatsApp Business concierge ordering.",
   description:
     "Discover IMARO WATCHES — a curated Pakistani luxury timepiece showcase featuring men's, women's, classic, luxury, and sport watches with direct WhatsApp Business ordering.",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://imarowatches.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://imarowatches.store",
   country: "Pakistan",
   address: null, // Only rendered on /contact when an actual business address is provided
   currency: "PKR",

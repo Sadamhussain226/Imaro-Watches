@@ -134,7 +134,9 @@ export function DesktopNavigation() {
         >
           <div className="rounded-[var(--radius-md)] bg-[#101820] border border-[#C6A56B]/25 shadow-2xl py-2 backdrop-blur-md">
             {siteConfig.collectionLinks.map((item) => {
-              const isItemActive = pathname === item.href;
+              const normalizedPath =
+                pathname !== "/" ? pathname.replace(/\/+$/, "") : "/";
+              const isItemActive = normalizedPath === item.href;
               return (
                 <Link
                   key={item.href}
